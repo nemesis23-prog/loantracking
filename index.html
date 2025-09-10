@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Loan Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+
+<div id="login-section">
+  <h2>LOAN TRACKING</h2>
+
+<input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <button id="signup-btn">Sign Up</button>
+  <button id="login-btn">Login</button>
+</div>
+
+
+<div id="loan-tracker" style="display:none;">
+  <h2 align="center">LOAN TRACKING</h2>
+  <p id="greeting" style="font-weight:600; color:#0b3954; text-align:center; margin-bottom:15px;"></p>
+  
+  <input type="text" id="borrower-name" placeholder="Name">
+  <input type="number" id="loan-amount" placeholder="Amount">
+  <input type="date" id="loan-date"> 
+  <input type="number" id="loan-weeks" placeholder="Weeks Until Due">
+  <button id="add-loan-btn">Add</button>
+
+ 
+  <table id="loan-table">
+    <tr>
+      <th>Name</th>
+      <th>Amount</th>
+      <th>Date</th>
+      <th>Due Date</th>
+      <th>Actions</th>
+    </tr>
+  </table>
+
+  <button id="logout-btn">Logout</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
